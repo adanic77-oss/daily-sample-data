@@ -1,0 +1,34 @@
+[
+  {
+    "releaseDateKey": 20261204,
+    "displayDate": "Dec 4",
+    "originalTitle": "Winter Sadness",
+    "originalArtist": "Kool & The Gang",
+    "originalYear": "1975",
+    "originalVideoId": "juEzbSmWpHQ",
+    "originalStartSeconds": 95,
+    "originalDurationSeconds": 8,
+    "modernTitle": "Picture Me Rollin'",
+    "modernArtist": "2Pac",
+    "modernYear": "1996",
+    "modernVideoId": "n8QurABRsqE",
+    "modernStartSeconds": 20,
+    "modernDurationSeconds": 10
+  },
+  {
+    "releaseDateKey": 20261203,
+    "displayDate": "Dec 3",
+    "originalTitle": "Harder, Better, Faster, Stronger",
+    "originalArtist": "Daft Punk",
+    "originalYear": "2001",
+    "originalVideoId": "gAjR4_CbPpQ",
+    "originalStartSeconds": 59,
+    "originalDurationSeconds": 8,
+    "modernTitle": "Stronger",
+    "modernArtist": "Kanye West",
+    "modernYear": "2007",
+    "modernVideoId": "PsO6ZnUZI0g",
+    "modernStartSeconds": 51,
+    "modernDurationSeconds": 10
+  }
+]
